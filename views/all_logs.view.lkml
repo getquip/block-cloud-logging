@@ -1,6 +1,6 @@
 view: all_logs {
   # DATASET_ID and LOG_TABLE_NAME are constants set in the manifest file
-  sql_table_name: `@{PROJECT_ID}.@{DATASET_ID}.@{LOG_TABLE_NAME}` ;;
+  sql_table_name: `quip-dw-raw.quip_gcp_audit_logs._AllLogs` ;;
 
   # parameters
 

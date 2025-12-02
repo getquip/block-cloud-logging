@@ -1,5 +1,5 @@
 # Define the database connection to be used for this model.
-connection: "@{CONNECTION_NAME}"
+connection: "looker_prod"
 
 # include all the views
 include: "/views/**/*.view"
